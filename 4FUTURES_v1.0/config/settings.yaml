@@ -1,0 +1,44 @@
+# OKX API Credentials (Loaded from .env)
+OKX_API_KEY: "YOUR_OKX_API_KEY"
+OKX_SECRET_KEY: "YOUR_OKX_SECRET_KEY"
+OKX_PASSPHRASE: "YOUR_OKX_PASSPHRASE"
+OKX_DEMO_TRADING: True
+
+# Trading Parameters
+TRADING_PAIRS: ["BTC-USDT", "ETH-USDT", "SOL-USDT", "BNB-USDT", "DOGE-USDT", "XRP-USDT"]
+MAX_POSITION_CAPITAL_PERCENTAGE: 0.05
+DEFAULT_LEVERAGE: 10
+RISK_REWARD_RATIO: 1.5
+ATR_SL_MULTIPLIER: 2.0 # Stop Loss = 2 * ATR
+
+# Strategy & Main Loop
+STRATEGY_CYCLE_INTERVAL_SECONDS: 1800 
+
+# AI/ML Settings
+MODEL_ARCHITECTURE: 'LSTM' # Options: 'LSTM', 'Transformer'
+MODEL_PATH: "data/model_weights/lstm_model.keras"
+SCALER_PATH: "data/model_weights/scaler.pkl" # Path to save/load the StandardScaler
+FEATURE_SETTINGS:
+  CANDLESTICK_INTERVAL: "15m" # The base timeframe for entries
+  LOOKBACK_PERIOD: 1000
+SEQUENCE_LENGTH: 45 # Number of past data points to use for LSTM sequence
+MTA_SETTINGS: # Multi-Timeframe Analysis Settings
+  ENABLED: True
+  HIGHER_TIMEFRAME: "4H" # Timeframe for trend analysis
+
+
+# --- Automated Continuous Learning ---
+AUTO_RETRAIN_ENABLED: True
+RETRAIN_AFTER_N_TRADES: 15 # Trigger retraining after this many completed trades
+
+# Data & Logging
+TRADE_HISTORY_FILE: "data/trade_history.csv"
+LOG_LEVEL: "INFO"
+LOG_FILE: "logs/bot_run.log"
+
+# Monitoring & Notifications
+NOTIFIER_ENABLED: True
+TELEGRAM_BOT_TOKEN: "YOUR_TELEGRAM_BOT_TOKEN"
+TELEGRAM_CHAT_ID: "YOUR_TELEGRAM_CHAT_ID"
+CLOUD_BACKUP_ENABLED: False
+CLOUD_BACKUP_INTERVAL_HOURS: 24

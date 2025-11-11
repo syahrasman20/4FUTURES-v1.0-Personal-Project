@@ -1,0 +1,28 @@
+# requirements.txt
+
+# For configuration
+pyyaml
+python-dotenv
+
+# For API communication with OKX
+okx-api
+
+# For data analysis, manipulation, and machine learning
+pandas
+numpy
+scikit-learn
+tensorflow
+keras
+h5py # For saving/loading Keras models
+
+# For making HTTP requests (can be a fallback or for other integrations)
+requests
+
+# For real-time monitoring dashboard
+streamlit
+
+# For cloud backup (example: Google Drive)
+PyDrive2
+
+# For logging
+loguru
